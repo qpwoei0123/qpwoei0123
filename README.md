@@ -2,7 +2,7 @@
 <summary><h1>Do not open.</h1></summary>
 <br>
 
-<img src="face.png" width="160" alt="">
+<img src="boom.svg" width="160" alt="Boom">
 
 **You opened it.** Now you have to read my blog.
 
