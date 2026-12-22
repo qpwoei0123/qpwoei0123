@@ -1,5 +1,5 @@
 <details>
-<summary><b>Do not open.</b></summary>
+<summary><h1>Do not open.</h1></summary>
 <br>
 
 <img src="face.png" width="160" alt="">
