@@ -1,5 +1,5 @@
 <details>
-<summary><h1>Do not open.</h1></summary>
+<summary><h1>Do not open ⛔️</h1></summary>
 <br>
 
 <img src="boom.svg" width="160" alt="Boom">
